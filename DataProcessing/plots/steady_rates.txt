@@ -1,0 +1,9 @@
+Log: ../logs/tm13_alllog_20261126_111329_longrun.csv
+Config: qcm_config.ini
+
+[steady_1]  rate column: Rate60pt_Hz_s, unit: Hz/s (sign inverted)
+  window: Cu50w #34  139.9 .. 52526.3 s
+  Ch  Dev      N       mean      std     median  fit slope
+   1   13 679802    13.2078   0.7014    13.0871    13.1492
+   2   13 679904     0.0012   0.0096     0.0000    -0.0006
+   3   14 679941     1.9334   0.0795     1.9311     1.9321

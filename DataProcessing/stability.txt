@@ -1,0 +1,51 @@
+Log: ../logs/tm13_alllog_20261126_111329_longrun.csv
+Window: 385 .. 52531 s  (14.48 h), bin = 120 s, 435 bins
+Rate column: Rate60pt_Hz_s, unit Hz/s (sign inverted); loading correction in main analysis: off
+
+=== Ch 1 (dev 13) ===
+bins used: 420/435
+mean rate 13.1748 Hz/s | SD of bins 0.6215 (4.72 %) | min/max bin 12.3652 / 14.5070
+linear drift: -1.102 %/h  (95 % CI ±0.646)  -> SIGNIFICANT; over window -15.94 %
+   residual lag-1 autocorr 0.99, effective n 4 of 420
+   trend, raw rate: -1.102 %/h (±0.646)
+   trend, loading-corrected: +0.612 %/h (±0.589)
+   trend, rate from frequency fit per bin: -1.103 %/h (±0.644)  [independent of the rate filter]
+first 30 min: 14.4922 (SD of bins 0.0181, n=15) | last 30 min: 12.4522 (SD 0.0384, n=15) | change -14.08 %
+frequency shift in window: -687599 Hz (-11.594 %) -> first-order sensitivity change -21.84 % (df/dt ~ f^2)
+jumps (> 5 robust sigma between bins): 3.58 h (-0.65 %), 9.75 h (+0.63 %), 10.45 h (-0.61 %), 10.48 h (+0.59 %), 10.85 h (-0.72 %), 10.88 h (+0.58 %), 13.85 h (+0.76 %), 13.88 h (-0.73 %)
+short-term noise (median within-bin SD / rate): 2.34 %
+Allan deviation: 0.505 % at 10 s, minimum 0.112 % at 220 s, 3.813 % at 17380 s
+
+=== Ch 2 (dev 13) ===
+bins used: 420/435
+mean rate 0.0007 Hz/s | SD of bins 0.0063 (918.00 %) | min/max bin -0.0027 / 0.0707
+linear drift: -79.335 %/h  (95 % CI ±447.637)  -> not significant; over window -1147.72 %
+   residual lag-1 autocorr 0.99, effective n 4 of 420
+   trend, raw rate: -79.335 %/h (±447.637)
+   trend, loading-corrected: -79.336 %/h (±447.638)
+   trend, rate from frequency fit per bin: -78.641 %/h (±446.638)  [independent of the rate filter]
+first 30 min: 0.0264 (SD of bins 0.0195, n=15) | last 30 min: 0.0007 (SD 0.0002, n=15) | change -97.26 %
+frequency shift in window: -33 Hz (-0.001 %) -> first-order sensitivity change -0.00 % (df/dt ~ f^2)
+jumps (> 5 robust sigma between bins): 0.05 h (-1876.63 %), 0.08 h (-1473.96 %), 0.12 h (-1065.37 %), 0.15 h (-959.45 %), 0.18 h (-1265.08 %), 0.22 h (-561.81 %), 0.25 h (-556.09 %), 0.28 h (-325.70 %), 0.32 h (-339.32 %), 3.02 h (+201.71 %) ...
+short-term noise (median within-bin SD / rate): 193.28 %
+Allan deviation: 221.297 % at 10 s, minimum 79.516 % at 60 s, 118.934 % at 17380 s
+
+=== Ch 3 (dev 14) ===
+bins used: 420/435
+mean rate 1.9301 Hz/s | SD of bins 0.0587 (3.04 %) | min/max bin 1.7959 / 2.0469
+linear drift: -0.724 %/h  (95 % CI ±0.018)  -> SIGNIFICANT; over window -10.47 %
+   residual lag-1 autocorr 0.34, effective n 208 of 420
+   trend, raw rate: -0.724 %/h (±0.018)
+   trend, loading-corrected: -0.486 %/h (±0.017)
+   trend, rate from frequency fit per bin: -0.723 %/h (±0.020)  [independent of the rate filter]
+first 30 min: 2.0387 (SD of bins 0.0138, n=15) | last 30 min: 1.8363 (SD 0.0058, n=15) | change -9.92 %
+frequency shift in window: -100623 Hz (-1.701 %) -> first-order sensitivity change -3.37 % (df/dt ~ f^2)
+jumps (> 5 robust sigma between bins): 0.05 h (+0.72 %), 0.08 h (+0.67 %), 0.12 h (+0.53 %), 3.08 h (-0.87 %), 3.12 h (+0.70 %), 5.35 h (-8.42 %), 5.38 h (+8.08 %), 5.75 h (-2.22 %), 5.78 h (+1.45 %), 5.82 h (+0.51 %) ...
+short-term noise (median within-bin SD / rate): 1.13 %
+Allan deviation: 1.507 % at 10 s, minimum 0.211 % at 790 s, 2.336 % at 17380 s
+
+=== Ratio Ch1/Ch2 ===
+mean 546133.7763 | drift -30.172 %/h (95 % CI ±48.856) -> not significant; over window -436.49 %
+Reading: ratio flat while rates drift -> common cause (source, power, pressure). Ratio drifts -> sensor-specific (crystal loading, temperature, geometry).
+
+Notes on interpretation: drift CI uses bin means with an autocorrelation correction; QCM rate drift mixes real source drift, crystal loading (partly removed by loading_correction, first order only) and temperature effects (not measured here). Allan deviation: slope about -0.5 = white noise, ~0 = flicker floor, +1 = linear drift.
