@@ -110,7 +110,11 @@ void MonitorChannel::Render(float width, float height, bool showPlots)
 {
     ImGui::PushID(m_id);
     const bool poppedOutThisFrame = m_poppedOut;
+<<<<<<< HEAD
     const bool drawPlots = showPlots;
+=======
+    const bool drawPlots = showPlots || poppedOutThisFrame;
+>>>>>>> 68549c000dcb8e9aec9fd0aecec9679ffdd95b83
 
     bool windowOpen = true;
     if (poppedOutThisFrame)
@@ -182,6 +186,7 @@ void MonitorChannel::Render(float width, float height, bool showPlots)
     {
         ImGui::Separator();
 
+<<<<<<< HEAD
         if (ImGui::Button("Reset plot"))
         {
             m_time_s.clear(); m_frequency_hz.clear();
@@ -189,6 +194,16 @@ void MonitorChannel::Render(float width, float height, bool showPlots)
             m_appStart = std::chrono::steady_clock::now();
         }
 
+=======
+    if (ImGui::Button("Reset plot"))
+    {
+        m_time_s.clear(); m_frequency_hz.clear();
+        m_rate5.clear(); m_rate30.clear(); m_rate60.clear();
+        m_appStart = std::chrono::steady_clock::now();
+    }
+    if (drawPlots) 
+    {
+>>>>>>> 68549c000dcb8e9aec9fd0aecec9679ffdd95b83
         if (!m_frequency_hz.empty())
         ImGui::Text("Latest: %.2f Hz", m_frequency_hz.back());
         // ImGui::Text("Polls: %d  OK: %d", m_worker.GetPollCount(), m_worker.GetSuccessCount());

@@ -332,7 +332,11 @@ int main(int, char**)
                 float spacing = ImGui::GetStyle().ItemSpacing.x;
                 float panelW = dockedCount > 0 ? (avail.x - spacing * (dockedCount - 1)) / dockedCount : avail.x;
                 panelW = (std::max)(panelW, 380.0f); // don't get unusably narrow with many channels
+<<<<<<< HEAD
                 float controlsH = ImGui::GetFrameHeightWithSpacing() * 4.0f + ImGui::GetStyle().WindowPadding.y * 2.0f;
+=======
+                float controlsH = ImGui::GetFrameHeightWithSpacing() * 8.0f + ImGui::GetStyle().WindowPadding.y * 2.0f;
+>>>>>>> 68549c000dcb8e9aec9fd0aecec9679ffdd95b83
                 float panelH = g_combinedPlot ? controlsH : avail.y;
 
                 for (size_t i = 0; i < g_channels.size(); ++i)
